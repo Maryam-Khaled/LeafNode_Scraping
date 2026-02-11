@@ -1,0 +1,22 @@
+# Word files (scraped output)
+*.docx
+
+# Compressed archives
+*.rar
+
+# Batch output folders (scraped data)
+Batch_*/
+BoardMakingMachines_v2/
+ZillionParts_Scraped_v3/
+
+# Loose data folders
+equipments_*/
+
+# URL caches and logs
+*_urls.txt
+processed_urls.txt
+category_urls.txt
+
+# Python
+__pycache__/
+*.pyc
